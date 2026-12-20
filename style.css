@@ -288,6 +288,9 @@ p, h1, h2 { margin: 0; }
 
 .caption .name { color: var(--muted); }
 
+.quick-links { margin-top: 14px; font-family: var(--sans); font-size: 13.3333px; font-weight: 700; color: var(--muted); }
+.quick-links a { color: var(--green); }
+
 .text h2 span {
   font-family: var(--sans);
   font-size: 24px;
@@ -331,6 +334,9 @@ p, h1, h2 { margin: 0; }
 
 .pub-title { font-weight: 700; }
 .pub-head.wip { cursor: default; padding-right: 8px; }
+
+/* Small "New" label before recent items */
+.new { font-family: var(--sans); font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: #a8321e; }
 
 .pub-toggle {
   position: absolute;
