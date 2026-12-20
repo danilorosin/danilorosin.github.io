@@ -257,12 +257,16 @@ p, h1, h2 { margin: 0; }
 
 .row { padding: 24px 0; }
 
+/* Section headings sit close to the list below them */
+.row-head { padding-bottom: 0; }
+.row-head + .row { padding-top: 0; }
+
 /* Text: paragraphs and headings as Google Sites stacks them */
 .text p + p,
 .text h2 + p,
 .text h1 + p { margin-top: 16px; }
 
-.text h1:not(:first-child) { margin-top: 30px; }
+.text h1:not(:first-child) { margin-top: 24px; }
 
 .text.justify p { text-align: justify; }
 
@@ -304,7 +308,7 @@ p, h1, h2 { margin: 0; }
 /* Section headings in CV / Publications (span inside a large H1 line) */
 .text h1 {
   font-size: 45.3333px;
-  line-height: 62.56px;
+  line-height: 40px;
   font-weight: 700;
   color: var(--green);
 }
@@ -424,6 +428,8 @@ p, h1, h2 { margin: 0; }
   .banner .col { padding-top: 0; padding-bottom: 0; }
 
   .row { padding: 0; }
+  .row-head .col { padding-bottom: 0; }
+  .row-head + .row .col { padding-top: 8px; }
 
   .home-photo-col { width: 50%; margin: 0 auto; }
 
