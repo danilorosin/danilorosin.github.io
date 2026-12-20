@@ -292,6 +292,10 @@ p, h1, h2 { margin: 0; }
 
 .caption .name { color: var(--muted); }
 
+/* Research interests under the home text */
+.text .interests { margin-top: 24px; text-align: left; font-family: var(--sans); font-size: 13.3333px; line-height: 20px; color: var(--muted); }
+.text .interests .label { font-weight: 700; color: var(--green); }
+
 .quick-links { margin-top: 14px; font-family: var(--sans); font-size: 13.3333px; font-weight: 700; color: var(--muted); }
 .quick-links a { color: var(--green); }
 
