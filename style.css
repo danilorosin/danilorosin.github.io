@@ -259,7 +259,7 @@ p, h1, h2 { margin: 0; }
 .text h2 + p,
 .text h1 + p { margin-top: 16px; }
 
-.text h1:not(:first-child) { margin-top: 45.3333px; }
+.text h1:not(:first-child) { margin-top: 30px; }
 
 .text.justify p { text-align: justify; }
 
@@ -307,6 +307,12 @@ p, h1, h2 { margin: 0; }
 .text h1.lg span { font-size: 21.3333px; line-height: 29.44px; }
 
 .text .cv-link { color: var(--green); font-weight: 700; }
+
+/* CV entries: date column on the left, text wraps beside it */
+.cv-list { list-style: none; margin: 0; padding: 0; }
+.text h1 + .cv-list { margin-top: 16px; }
+.cv-list li { display: grid; grid-template-columns: 8.5em 1fr; column-gap: 1em; }
+.cv-date { white-space: nowrap; }
 
 /* Publications: collapsible item */
 .pub-item { border-bottom: 1px solid #5e5e5e; }
@@ -460,6 +466,11 @@ p, h1, h2 { margin: 0; }
   .icon-btn.search-btn { margin-left: auto; }
 
   .caption h1, .text h2 { font-size: 26.6667px; line-height: 24px; }
+
+  /* CV on phones: date above, in small grey type */
+  .cv-list li { display: block; }
+  .cv-list li + li { margin-top: 14px; }
+  .cv-date { display: block; font-family: var(--sans); font-size: 13px; color: var(--muted); }
 
   .site-footer { padding: 0; }
   .site-footer .col { padding-top: 24px; padding-bottom: 24px; }
