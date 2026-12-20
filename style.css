@@ -369,6 +369,8 @@ p, h1, h2 { margin: 0; }
 .pub-body p span { font-family: var(--sans); font-size: 13.3333px; }
 
 .pub-body a { color: var(--green); }
+.pub-body .presented { margin-top: 8px; }
+.pub-body .presented span { color: #5f6368; font-style: italic; }
 
 /* Divider above the footer on the CV page */
 .divider-row { height: 19px; }
